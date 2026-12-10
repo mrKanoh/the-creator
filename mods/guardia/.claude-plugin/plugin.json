@@ -1,0 +1,7 @@
+{
+  "name": "guardia",
+  "version": "0.1.0",
+  "author": { "name": "mrKanoh" },
+  "types": "./types/index.d.ts",
+  "description": "Frena gh pr create con PROGRESS.md sin cerrar y las ediciones en skills/ de la carpeta principal de Creador."
+}
