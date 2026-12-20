@@ -1,0 +1,6 @@
+{
+  "name": "contexto",
+  "version": "0.1.0",
+  "author": { "name": "mrKanoh" },
+  "description": "Avisa al modelo su porcentaje de contexto: al 70 % cierra la etapa en curso y al 85 % entrega el traspaso."
+}
